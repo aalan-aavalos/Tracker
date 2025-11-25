@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Meditation Tracker</string>
+    <string name="add_session">Agregar Sesión</string>
+    <string name="duration">Duración</string>
+    <string name="minutes">minutos</string>
+    <string name="mood">Estado de ánimo</string>
+    <string name="notes">Notas</string>
+    <string name="save_session">Guardar Sesión</string>
+    <string name="meditation">Meditación</string>
+    <string name="breathing">Respiración</string>
+    <string name="yoga">Yoga</string>
+    <string name="journaling">Diario</string>
+    <string name="gratitude">Gratitud</string>
+</resources>
